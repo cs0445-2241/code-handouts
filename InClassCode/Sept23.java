@@ -25,7 +25,7 @@ public final class Sept23 {
             array[index] = array[index + 1];
 
         }
-        arrray[to] = temp;
+        array[to] = temp;
 
     }
 
